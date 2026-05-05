@@ -48,5 +48,9 @@ logs
 
 test/test-coverage
 
+# Workspace config with credentials
+workspace.json
+scripts/workspace.json
+
 # Onboarding workspace config - may contain secrets
 scripts/onboarding/config/workspace.json
